@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(34, 40, 49);
+    color : white;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+    text-decoration: none;
+
+}
+.nav a{
+    margin-top: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    background-color: rgb(249, 109, 0);
+    width: 30%;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 20px;
+}
+
+.nav:hover a{
+    background-color: #f9ab00;
+}
