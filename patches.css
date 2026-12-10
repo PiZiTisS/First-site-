@@ -6,6 +6,7 @@ body{
     font-style: normal;
     font-size: 25px;
     line-height: 1.6;
+    margin : 20px;
 }
 .nav{
     display: flex;
