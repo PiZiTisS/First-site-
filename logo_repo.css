@@ -24,11 +24,27 @@ body{
     border-radius: 20px;
 }
 
-.nav:hover a{
+.hover:hover{
     background-color: #f9ab00;
 }
 
 .image{
     max-width: 100%;
     height: auto;
+}
+
+@media (max-width: 650px) {
+  .nav a {
+    flex: 100%;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .nav {
+    flex: 100%;
+    flex-direction: column;
+    
+
+}
 }
