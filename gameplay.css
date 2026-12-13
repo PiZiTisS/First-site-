@@ -7,11 +7,19 @@ body{
     font-size: 25px;
     line-height: 1.6;
     margin : 20px;
+    padding-top: 35px;
 }
 .nav{
     display: flex;
     justify-content: space-around;
     text-decoration: none;
+    position: fixed;   
+    top: 0;            
+    left: 0;
+    width: 100%;       
+    background-color: rgb(57, 62, 70);
+    z-index: 1000;
+    padding-bottom: 20px;
 
 }
 .nav a{
