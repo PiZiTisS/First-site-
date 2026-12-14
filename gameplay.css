@@ -21,6 +21,7 @@ body{
     background-color: rgb(57, 62, 70);
     z-index: 1000;
     padding-bottom: 20px;
+    border-bottom:2px solid #f9ab00 ;
 
 }
 .nav a{
@@ -55,4 +56,12 @@ body{
     
 
 }
+}
+
+.hide p{
+  display: none;
+}
+
+.hide p{
+  display: none;
 }
