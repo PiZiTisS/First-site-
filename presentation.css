@@ -97,25 +97,33 @@ body{
 .gauche{
     justify-content: left;
 }
-
 .cards{
-    margin-left: 75px;
-    margin-right: 75px;
-    padding-top: 10px;
     display: flex;
     justify-content: flex-start;
-    gap: 4%;
+    gap: 20px 2%;
     flex-wrap: wrap;
-    text-decoration: none;
+    margin: 75px;
 }
 
-.cards p{
-    padding: 10px;
+.card{
     text-decoration: none;
-    color: white;
-    width: 20%;
-    font-size: 30px;
     background-color: rgb(34, 40, 49);
     border-radius: 20px;
     border: 2px solid rgb(249, 109, 0);
+    width: 22%;
+    font-size: 20px;
+    padding: 50px;
+    text-align: center;
+}
+
+.T1{
+    border: 2px solid rgb(64, 255, 0);
+}
+
+.T2{
+    border: 2px solid rgb(249, 109, 0);
+}
+
+.T3{
+    border: 2px solid rgb(255, 0, 0);
 }
