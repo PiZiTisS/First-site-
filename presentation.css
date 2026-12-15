@@ -1,6 +1,6 @@
 body{
     margin: 10px;
-    background-color: rgb(34, 40, 49);
+    background-color: rgb(57, 62, 70);
     color : white;
     font-family: "Bebas Neue", sans-serif;
     font-weight: 400;
@@ -20,10 +20,10 @@ body{
     top: 0;            
     left: 0;
     width: 100%;       
-    background-color: rgb(57, 62, 70);
+    background-color: rgb(34, 40, 49);
     z-index: 1000;
     padding-bottom: 20px;
-    border-bottom:2px solid #f9ab00 ;
+    border-bottom:2px solid rgb(249, 109, 0) ;
 }
 .nav a{
     text-decoration: none;
@@ -96,4 +96,26 @@ body{
 
 .gauche{
     justify-content: left;
+}
+
+.cards{
+    margin-left: 75px;
+    margin-right: 75px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 4%;
+    flex-wrap: wrap;
+    text-decoration: none;
+}
+
+.cards p{
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+    width: 20%;
+    font-size: 30px;
+    background-color: rgb(34, 40, 49);
+    border-radius: 20px;
+    border: 2px solid rgb(249, 109, 0);
 }
