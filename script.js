@@ -23,11 +23,24 @@ const chargerCartes = async() => {
   const data = await fetch("monstres.json");
   const cartes = await data.json();
   const mobs = document.querySelector(".cards")
+  let niv = ""
+  let color = ""
   cartes.forEach(c => {
+    if (c.tier === 3){
+      niv = "T3"
+      color = "red"
+    }else if (c.tier === 2){
+      niv = "T2"
+      color = "yellow"
+    }else if (c.tier === 1){
+      niv = "T1"
+      color = "green"
+    }
     mobs.innerHTML += `
-    <div class="card">
+    <div class="card ${niv}">
+    <u><p class = "lefttxt ${color}">Tier ${c.tier}</p></u>
     <h1>${c.nom}</h1>
-    <p>PV : ${c.hp}<p>
+    <p>PV : ${c.pv}<p>
     <p>${c.description}</p>
     </div>`;
  });
