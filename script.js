@@ -1,5 +1,5 @@
 const show = document.querySelectorAll(".here");
-const edit = document.querySelectorAll(".edittext")
+const edit = document.querySelectorAll(".edittext");
 
 
 show.forEach(i => {

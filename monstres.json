@@ -1,0 +1,33 @@
+[
+  { "nom": "Apex Predator", "hp": 150, "description": "Un canard d’apparence adorable qui cache un alter ego agressif : il fonce sur les joueurs et enchaîne les coups très rapidement." },
+  { "nom": "Bella", "hp": 200, "description": "Un poltergeist à tricycle rouge, invisible tant qu’on ne l’a pas mis en colère." },
+  { "nom": "Birthday Boy", "hp": 150, "description": "Une entité d’anniversaire flottante, accompagnée de ballons rouges, qui peut aspirer les PV des joueurs." },
+  { "nom": "Elsa", "hp": 600, "description": "Le monstre avec le plus de PV du jeu : peu dangereux au contact, mais impossible à soulever sans l’avoir étourdi avant." },
+  { "nom": "Gnome", "hp": 20, "description": "Un petit monstre très fragile et très fréquent : il poignarde pour de faibles dégâts mais s’acharne à détruire vos objets de valeur." },
+  { "nom": "Peeper", "hp": 30, "description": "Une créature qui vous observe et vous inflige de légers dégâts continus tant qu’elle vous voit." },
+  { "nom": "Shadow Child", "hp": 150, "description": "Une silhouette d’enfant qui apparaît à des endroits aléatoires de la carte et frappe fort quand elle vous voit." },
+  { "nom": "Spewer", "hp": 65, "description": "Un monstre qui se colle à un joueur et vomit sur lui ; fragile, il est facile à éliminer." },
+  { "nom": "Tick", "hp": 10, "description": "Une petite tique qui s’accroche aux joueurs pour drainer leurs PV ; sa santé grimpe jusqu’à 100 PV quand elle est gorgée." },
+
+  { "nom": "Animal", "hp": 150, "description": "Une entité de type araignée qui erre au hasard : peu menaçante pour vous, mais elle ravage vos objets de valeur." },
+  { "nom": "Banger", "hp": 50, "description": "Un crâne ambulant bourré de dynamite qui explose au contact ; à utiliser comme grenade contre d’autres monstres." },
+  { "nom": "Bowtie", "hp": 200, "description": "Une grande créature lente, moins dangereuse que la plupart des autres monstres." },
+  { "nom": "Chef", "hp": 150, "description": "Une grosse grenouille moustachue qui vous fonce dessus en roulant, couteaux dehors, et se hérisse de pointes au corps à corps." },
+  { "nom": "Gambit", "hp": 150, "description": "Un monstre joueur qui vous fait tourner sa roue : la case rouge fait mal, la case noire vous laisse à 1 PV." },
+  { "nom": "Headgrab", "hp": 150, "description": "Un monstre agile qui attaque avec un coup de pied plongeant suivi de coups de griffes." },
+  { "nom": "Heart Hugger", "hp": 300, "description": "Une entité robuste qui apparaît à des endroits aléatoires de la carte et inflige de lourds dégâts." },
+  { "nom": "Hidden", "hp": 100, "description": "Un monstre presque invisible qui n’inflige aucun dégât mais vous déplace sur la carte, ce qui gêne l’extraction." },
+  { "nom": "Mentalist", "hp": 150, "description": "Une entité qui vous repère à la vue et au son et frappe fort (50 de dégâts par attaque)." },
+  { "nom": "Oogly", "hp": 200, "description": "Un monstre au regard rivé vers le sol, dont le cône de vision vert ressemble à un projecteur facile à éviter." },
+  { "nom": "Rugrat", "hp": 150, "description": "Un petit monstre qui ramasse des objets de valeur pour vous les envoyer : plus l’objet est précieux, plus les dégâts sont importants." },
+  { "nom": "Upscream", "hp": 50, "description": "Un monstre fragile qui vous détecte à la vue et au son et inflige des dégâts modérés." },
+
+  { "nom": "Cleanup Crew", "hp": 350, "description": "Une masse couverte de têtes qui lui donnent une vision à 360° ; elle combine coups, explosions et radiations." },
+  { "nom": "Clown", "hp": 250, "description": "Une bête titubante au visage de clown étiré, qui tire un laser lent et télégraphié et frappe aussi à coups de pied." },
+  { "nom": "Headman", "hp": 250, "description": "Un monstre capable d’attaquer les joueurs cachés sous les meubles ; chaque coup inflige 50 de dégâts." },
+  { "nom": "Huntsman", "hp": 250, "description": "Un chasseur complètement aveugle mais doté d’une ouïe exceptionnelle : le moindre bruit peut lui valoir un tir dévastateur." },
+  { "nom": "Loom", "hp": 500, "description": "Un monstre qui sait toujours où vous êtes, impossible à semer en vous cachant, et qui écrase ses proies entre ses mains." },
+  { "nom": "Reaper", "hp": 250, "description": "Un monstre qui vous repère à la vue et au son et vous inflige des dégâts répétés à grande vitesse." },
+  { "nom": "Robe", "hp": 250, "description": "Une entité qui vous repère au contact visuel direct et peut aussi vous atteindre sous votre cachette ; très douloureuse si on la laisse approcher." },
+  { "nom": "Trudge", "hp": 500, "description": "Un colosse qui combine coups écrasants, explosion et morsure ; l’un des monstres les plus résistants du jeu." }
+]
