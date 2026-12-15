@@ -23,7 +23,7 @@ body{
     background-color: rgb(34, 40, 49);
     z-index: 1000;
     padding-bottom: 20px;
-    border-bottom:2px solid rgb(249, 109, 0) ;
+    border-bottom:5px solid rgb(249, 109, 0) ;
 }
 .nav a{
     text-decoration: none;
@@ -34,7 +34,7 @@ body{
     display: flex;
     justify-content: space-around;
     border-radius: 20px;
-    border: 2px solid #FFFFFF;
+    border: 3px solid #FFFFFF;
 }
 
 .image{
@@ -42,7 +42,7 @@ body{
     max-height: 300px;
     height: auto;
     border-radius: 10px;
-    border:2px solid #f9ab00;
+    border:3px solid #f9ab00;
     margin-top: 20px;
 }
 
@@ -102,7 +102,7 @@ body{
     justify-content: flex-start;
     gap: 20px 2%;
     flex-wrap: wrap;
-    margin: 75px;
+    margin: 10%;
 }
 
 .card{
@@ -117,13 +117,29 @@ body{
 }
 
 .T1{
-    border: 2px solid rgb(64, 255, 0);
+    border: 5px solid rgb(64, 255, 0);
 }
 
 .T2{
-    border: 2px solid rgb(249, 109, 0);
+    border: 5px solid rgb(249, 178, 0);
 }
 
 .T3{
-    border: 2px solid rgb(255, 0, 0);
+    border: 5px solid rgb(255, 0, 0);
+}
+
+.green {
+    color: rgb(64, 255, 0);
+}
+
+.yellow {
+    color: rgb(249, 178, 0);
+}
+
+.red{
+    color: rgb(255, 0, 0);
+}
+
+.lefttxt{
+    text-align: left;
 }

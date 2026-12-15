@@ -67,5 +67,6 @@ body{
 }
 
 iframe{
-  border: 2px solid rgb(249, 109, 0)
+  border: 2px solid rgb(249, 109, 0);
+  max-width: 100%;
 }
