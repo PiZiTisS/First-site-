@@ -48,6 +48,7 @@ const chargerCartes = async() => {
 
         mobs.innerHTML += `
         <div class="card ${niv}">
+        <img class="mobimage" src = ${c.image}>
           <u><p class="lefttxt ${color}">Tier ${c.tier}</p></u>
           <h1>${c.nom}</h1>
           <p>PV : ${c.pv}</p>
