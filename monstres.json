@@ -1,174 +1,174 @@
 [
   {
-    "nom": "Peeper",
+    "nom": "peeper",
     "pv": 30,
     "tier": 1,
     "description": "Gros œil accroché au plafond qui se verrouille sur le regard des joueurs et leur inflige des dégâts tant qu’ils le fixent."
   },
   {
-    "nom": "Shadow Child",
+    "nom": "shadow Child",
     "pv": 150,
     "tier": 1,
     "description": "Silhouette d’enfant qui se téléporte près des joueurs en riant ; si on la fixe trop longtemps, elle les projette en arrière (30 dégâts)."
   },
   {
-    "nom": "Gnome",
+    "nom": "gnome",
     "pv": 20,
     "tier": 1,
     "description": "Petits monstres en groupe qui s’attaquent surtout au butin pour en réduire la valeur ; on les tue facilement en les jetant au sol."
   },
   {
-    "nom": "Apex Predator",
+    "nom": "apex Predator",
     "pv": 150,
     "tier": 1,
     "description": "Caneton inoffensif qui se transforme en prédateur féroce pendant 10 secondes si on le touche ou l’attrape."
   },
   {
-    "nom": "Spewer",
+    "nom": "spewer",
     "pv": 65,
     "tier": 1,
     "description": "Créature volante bruyante qui vomit sur les joueurs ou s’accroche à eux, ce qui fait vomir le joueur sur ses coéquipiers et le butin."
   },
   {
-    "nom": "Birthday Boy",
+    "nom": "birthday Boy",
     "pv": 150,
     "tier": 1,
     "description": "Place des ballons dans la carte : si un joueur en fait éclater un, il le prend en chasse. Tous les ballons disparaissent s’il meurt."
   },
   {
-    "nom": "Elsa",
+    "nom": "elsa",
     "pv": 600,
     "tier": 1,
     "description": "Chien d’apparence amicale qui se transforme en monstre agressif si on l’ignore trop longtemps ; il vaut mieux lui faire une caresse."
   },
   {
-    "nom": "Tick",
+    "nom": "tick",
     "pv": 10,
     "tier": 1,
     "description": "Parasite qui se jette sur le faisceau du joueur et absorbe sa vie jusqu’à 100 PV, puis se détache."
   },
   {
-    "nom": "Bella",
+    "nom": "bella",
     "pv": 200,
     "tier": 1,
     "description": "Poltergeist à tricycle inoffensif qui sonne sa cloche si on reste trop près ; après trois sonneries, il devient agressif."
   },
   {
-    "nom": "Rugrat",
+    "nom": "rugrat",
     "pv": 150,
     "tier": 2,
     "description": "Bébé voleur qui attrape un objet de valeur et le lance sur les joueurs ; inoffensif s’il n’a rien à lancer."
   },
   {
-    "nom": "Animal",
+    "nom": "animal",
     "pv": 150,
     "tier": 2,
     "description": "Créature à six pattes qui court dans tous les sens et peut charger les joueurs quand elle est provoquée."
   },
   {
-    "nom": "Upscream",
+    "nom": "upscream",
     "pv": 50,
     "tier": 2,
     "description": "Humanoïde déformé qui attrape les joueurs, hurle et les projette (10 dégâts) ; dangereux quand il y en a plusieurs."
   },
   {
-    "nom": "Chef",
+    "nom": "chef",
     "pv": 250,
     "tier": 2,
     "description": "Grenouille armée de couteaux qui bondit sur les joueurs en frappant dans tous les sens."
   },
   {
-    "nom": "Hidden",
+    "nom": "hidden",
     "pv": 100,
     "tier": 2,
     "description": "Monstre invisible repérable à ses bruits de pas et à un nuage de fumée ; il emporte un joueur loin de son équipe sans lui infliger de dégâts."
   },
   {
-    "nom": "Bowtie",
+    "nom": "bowtie",
     "pv": 150,
     "tier": 2,
     "description": "Créature lente qui se transforme en ventilateur pour souffler les joueurs et les empêcher de courir ou sauter."
   },
   {
-    "nom": "Mentalist",
+    "nom": "mentalist",
     "pv": 150,
     "tier": 2,
     "description": "Silencieux et capable de se téléporter, il soulève les joueurs avec ses pouvoirs psychiques puis les écrase au sol (50 dégâts)."
   },
   {
-    "nom": "Banger",
+    "nom": "banger",
     "pv": 50,
     "tier": 2,
     "description": "Crâne portant de la dynamite qui apparaît par groupes de trois et explose dès qu’il repère un joueur."
   },
   {
-    "nom": "Gambit",
+    "nom": "gambit",
     "pv": 150,
     "tier": 2,
     "description": "Roue de casino vivante qui attrape un joueur et lui fait tirer une couleur : soin, dégâts, argent ou PV réduits à 1."
   },
   {
-    "nom": "Heart Hugger",
+    "nom": "heart hugger",
     "pv": 300,
     "tier": 2,
     "description": "Crache un nuage de gaz qui attire le joueur vers un cœur flottant, puis le frappe cinq fois de suite (30 dégâts par coup)."
   },
   {
-    "nom": "Oogly",
+    "nom": "oogly",
     "pv": 200,
     "tier": 2,
     "description": "Ennemi volant qui patrouille au-dessus d’un cercle de détection et plonge sur les joueurs qui y restent trop longtemps."
   },
   {
-    "nom": "Headgrab",
+    "nom": "headgrab",
     "pv": 150,
     "tier": 2,
     "description": "Combattant au corps à corps qui peut ramasser la tête d’un joueur mort pour attaquer plus vite."
   },
   {
-    "nom": "Headman",
+    "nom": "headman",
     "pv": 250,
     "tier": 3,
     "description": "Immense tête flottante à la vue faible qui réagit à la lampe torche et fonce mordre les joueurs (50 dégâts)."
   },
   {
-    "nom": "Robe",
+    "nom": "robe",
     "pv": 250,
     "tier": 3,
     "description": "Silhouette en robe noire qui suit les joueurs en silence et se met à les poursuivre dès qu’on la regarde ; ses coups sont très puissants."
   },
   {
-    "nom": "Huntsman",
+    "nom": "huntsman",
     "pv": 250,
     "tier": 3,
     "description": "Chasseur aveugle armé d’un fusil à pompe qui tire sur tout ce qu’il entend, même un simple bruit."
   },
   {
-    "nom": "Reaper",
+    "nom": "reaper",
     "pv": 250,
     "tier": 3,
     "description": "Épouvantail aux bras en lames qui charge en moulinant, abîme le butin et fait tomber les objets des mains."
   },
   {
-    "nom": "Clown",
+    "nom": "clown",
     "pv": 250,
     "tier": 3,
     "description": "Géant bruyant qui tire un laser avec son nez puis tente de donner des coups de pied aux joueurs."
   },
   {
-    "nom": "Trudge",
+    "nom": "trudge",
     "pv": 500,
     "tier": 3,
     "description": "Colosse très lent qui traîne une massue : il attire les joueurs vers lui par une onde de choc avant de les écraser."
   },
   {
-    "nom": "Cleanup Crew",
+    "nom": "cleanup Crew",
     "pv": 350,
     "tier": 3,
     "description": "Lance des têtes explosives qui rebondissent vers les joueurs et laissent de la radiation ; en lâche une dernière à sa mort."
   },
   {
-    "nom": "Loom",
+    "nom": "loom",
     "pv": 500,
     "tier": 3,
     "description": "Ombre qui peut cibler un joueur depuis n’importe où sur la carte et lui inflige jusqu’à 100 dégâts avec une claque."

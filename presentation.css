@@ -103,6 +103,7 @@ body{
     gap: 20px 2%;
     flex-wrap: wrap;
     margin: 10%;
+    margin-top : 3%;
 }
 
 .card{
@@ -142,4 +143,15 @@ body{
 
 .lefttxt{
     text-align: left;
+}
+
+form{
+    text-align: center;
+}
+
+#searchbar{
+    border-radius: 20px;
+    border: 2px solid rgb(249, 109, 0);
+    width: 20%;
+    height: 30px;
 }
