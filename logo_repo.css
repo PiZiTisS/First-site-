@@ -49,15 +49,19 @@ body{
 @media (max-width: 650px) {
   .nav a {
     flex: 100%;
+    flex-wrap: wrap;
     margin-top: 20px;
   }
-}
 
-@media (max-width: 650px) {
   .nav {
-    flex : 100%;
-    flex-direction: column;
-    
+    flex: 100%;
+    flex-wrap: wrap;
 
-}
+    }
+    
+    body{
+     padding-top:220px;
+     font-size: 18px;
+    }
+     
 }
