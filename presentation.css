@@ -8,7 +8,7 @@ body{
     font-size: 25px;
     line-height: 1.6;
     margin : 20px;
-    padding-top: 35px;
+    padding-top: 0px;
     margin-top: 35px;
 }
 .nav{
@@ -19,9 +19,9 @@ body{
     position: fixed;   
     top: 0;            
     left: 0;
-    width: 100%;       
+    width: 100%;
+    z-index: 1000;       
     background-color: rgb(34, 40, 49);
-    z-index: 1000;
     padding-bottom: 20px;
     border-bottom:5px solid rgb(249, 109, 0) ;
 }
@@ -49,17 +49,20 @@ body{
 @media (max-width: 650px) {
   .nav a {
     flex: 100%;
+    flex-wrap: wrap;
     margin-top: 20px;
   }
-}
 
-@media (max-width: 650px) {
   .nav {
     flex: 100%;
-    flex-direction: column;
-    
+    flex-wrap: wrap;
 
-}
+    }
+    
+    body{
+     font-size: 18px;
+    }
+     
 }
 
 .hover:hover{
@@ -68,7 +71,7 @@ body{
 }
 
 .button{
-    padding-top: 10px;
+    padding: 10px;
     display: flex;
     justify-content: space-around; 
     text-decoration: none;
@@ -102,8 +105,8 @@ body{
     justify-content: flex-start;
     gap: 20px 2%;
     flex-wrap: wrap;
-    margin: 10%;
     margin-top : 3%;
+    margin-left : 6.25%;
 }
 
 .card{
@@ -149,9 +152,33 @@ form{
     text-align: center;
 }
 
+@media (max-width: 1300px) {
+    .cards{
+        justify-content: center;
+        gap: 20px 10%;
+    }
+
+}
+
+@media (max-width: 650px) {
+    .card{
+     padding:20px;
+     width: 25%;
+    }
+
+}
+
+@media (max-width: 950px) {
+    .card{
+     width: 50%;
+    }
+
+}
+
 #searchbar{
     border-radius: 20px;
     border: 2px solid rgb(249, 109, 0);
-    width: 20%;
+    width: 30%;
+    min-width: 50px;
     height: 30px;
 }
