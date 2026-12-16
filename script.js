@@ -27,7 +27,7 @@ const chargerCartes = async() => {
   const formulaire = document.querySelector("form")
 
   const afficher = () => {
-    const recherche = barre.value;
+    const recherche = barre.value.toLowerCase();
     mobs.innerHTML = "";
 
     cartes.forEach(c => {
