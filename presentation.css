@@ -46,26 +46,6 @@ body{
     margin-top: 20px;
 }
 
-@media (max-width: 650px) {
-  .nav a {
-    flex: 100%;
-    flex-wrap: wrap;
-    margin-top: 20px;
-  }
-
-  .nav {
-    flex: 100%;
-    flex-wrap: wrap;
-
-    }
-    
-    body{
-    padding-top: 200px;
-     font-size: 18px;
-    }
-     
-}
-
 .hover:hover{
     background-color: #f9ab00;
     width: 30.5%;
@@ -177,6 +157,26 @@ form{
 
 }
 
+@media (max-width: 650px) {
+  .nav a {
+    flex: 100%;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+
+  .nav {
+    flex: 100%;
+    flex-wrap: wrap;
+
+    }
+    
+    body{
+    padding-top: 200px;
+     font-size: 18px;
+    }
+     
+}
+
 #searchbar{
     border-radius: 20px;
     border: 2px solid rgb(249, 109, 0);
@@ -187,8 +187,8 @@ form{
 
 .mobimage{
     text-align: left;
-    width: 200px;
-    height: 200px;
+    width: 175px;
+    height: 175px;
     object-fit: contain;
 }
 
