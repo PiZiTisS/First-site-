@@ -72,7 +72,7 @@ body{
 }
 
 .button{
-    padding: 10px;
+    padding-right: 10px;
     display: flex;
     justify-content: space-around; 
     text-decoration: none;
@@ -100,6 +100,7 @@ body{
 
 .gauche{
     justify-content: left;
+    padding-left: none;
 }
 .cards{
     display: flex;
@@ -188,4 +189,9 @@ form{
     text-align: left;
     width: 200px;
 
+}
+
+iframe{
+  border: 2px solid rgb(249, 109, 0);
+  max-width: 100%;
 }
