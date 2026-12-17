@@ -20,7 +20,7 @@ edit.forEach(a => {
 
 
 const chargerCartes = async() => {
-  const data = await fetch("monstres.json");
+  const data = await fetch("monsters.json");
   const cartes = await data.json();
   const mobs = document.querySelector(".cards")
   const barre = document.querySelector("#searchbar")
@@ -51,7 +51,7 @@ const chargerCartes = async() => {
         <img class="mobimage" src = ${c.image}>
           <u><p class="lefttxt ${color}">Tier ${c.tier}</p></u>
           <h1>${c.nom}</h1>
-          <p>PV : ${c.pv}</p>
+          <p>PV : ${c.hp}</p>
           <p>${c.description}</p>
         </div>`;
       }

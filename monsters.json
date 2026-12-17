@@ -1,0 +1,213 @@
+
+[
+  {
+    "nom": "apex predator",
+    "hp": 150,
+    "tier": 1,
+    "image": "monster-pics/Apex_Predator.webp",
+    "description": "Un petit canard qui vous suit partout, vous bloque le passage et réclame qu’on le porte. Si on l’attrape ou qu’on le blesse, il se transforme en prédateur volant et mord à toute vitesse pendant une dizaine de secondes."
+  },
+  {
+    "nom": "bella",
+    "hp": 200,
+    "tier": 1,
+    "image": "monster-pics/Bella_monster.webp",
+    "description": "Un tricycle hanté qui roule tranquillement tant qu’on ne s’attarde pas près de lui. Si vous restez trop longtemps à proximité, il fait sonner sa cloche, et après trois sonneries il devient agressif et fonce sur vous."
+  },
+  {
+    "nom": "birthday boy",
+    "hp": 150,
+    "tier": 1,
+    "image": "monster-pics/Birthday_Boy_monster.webp",
+    "description": "Un enfant d’anniversaire qui sème des ballons rouges un peu partout sur la carte. Faire éclater un ballon le met en alerte, et si c’est vous le responsable, il vous prend en chasse, même sous les meubles. Quand il meurt, tous ses ballons disparaissent."
+  },
+  {
+    "nom": "elsa",
+    "hp": 600,
+    "tier": 1,
+    "image": "monster-pics/Elsa_monster.webp",
+    "description": "Elle ressemble à un adorable chien et reste amicale tant qu’on s’occupe d’elle. Si on l’ignore une quinzaine de secondes, elle aboie puis se transforme en monstre qui vous projette contre les murs ; la caresser avant qu’elle ne change suffit à la calmer."
+  },
+  {
+    "nom": "gnome",
+    "hp": 20,
+    "tier": 1,
+    "image": "monster-pics/Gnome_Transparent.webp",
+    "description": "Un petit monstre qui vit en groupe de 3 à 5 et s’intéresse plus à détruire vos objets de valeur qu’à vous attaquer. Très fragile, on peut simplement l’attraper et le jeter au sol, ou même s’en servir comme projectile."
+  },
+  {
+    "nom": "peeper",
+    "hp": 30,
+    "tier": 1,
+    "image": "monster-pics/Peeper_Transparent.webp",
+    "description": "Un œil accroché au plafond, fermé tant que vous n’entrez pas dans son champ. Dès qu’il s’ouvre, il attire votre regard vers le haut et vous inflige des dégâts continus si vous le fixez trop longtemps ; rompre le contact visuel suffit à lui échapper."
+  },
+  {
+    "nom": "shadow child",
+    "hp": 150,
+    "tier": 1,
+    "image": "monster-pics/Shadow_Child_Transparent.webp",
+    "description": "Une silhouette d’enfant qui apparaît et disparaît en riant. Si vous croisez son regard trop longtemps, elle surgit et vous projette violemment en arrière, parfois contre un mur ou dans le vide. Fragile, un coup de mêlée suffit à l’éliminer."
+  },
+  {
+    "nom": "spewer",
+    "hp": 65,
+    "tier": 1,
+    "image": "monster-pics/Spewer_Transparent.webp",
+    "description": "Un monstre volant et bruyant qui s’accroche à un joueur et le fait vomir, ce qui blesse tout ce que ses vomissements touchent : joueurs, monstres et objets. Fragile, il peut aussi servir d’arme contre des ennemis plus costauds."
+  },
+  {
+    "nom": "tick",
+    "hp": 10,
+    "tier": 1,
+    "image": "monster-pics/Tick_monster.webp",
+    "description": "Une tique qui s’agrippe à un joueur et lui draine des PV jusqu’à environ 100, avant de se détacher, inoffensive. Une fois gorgée, sa mort libère un nuage de soin que l’équipe peut récupérer."
+  },
+  {
+    "nom": "animal",
+    "hp": 150,
+    "tier": 2,
+    "image": "monster-pics/Animal_Transparent.webp",
+    "description": "Une créature de type araignée qui erre sans but, plus peureuse qu’agressive : attrapée, elle panique et s’enfuit en zigzag. Elle ravage surtout vos objets de valeur et piétine parfois les gnomes."
+  },
+  {
+    "nom": "banger",
+    "hp": 50,
+    "tier": 2,
+    "image": "monster-pics/Banger_Transparent.webp",
+    "description": "Un crâne ambulant bourré de dynamite, inoffensif tant qu’on ne l’alerte pas ni ne le frappe. Sa mèche s’allume alors et il fonce pour exploser : mieux vaut l’attraper et le lancer au loin, ou s’en servir comme grenade contre un autre monstre."
+  },
+  {
+    "nom": "bowtie",
+    "hp": 200,
+    "tier": 2,
+    "image": "monster-pics/Bowtie_Transparent.webp",
+    "description": "Un monstre à nœud papillon qui, en vous repérant, pousse un cri strident dont l’onde de choc repousse tout autour de lui et vous empêche de courir ou de sauter. Il se rue ensuite sur les joueurs, mais il est lent et facile à toucher."
+  },
+  {
+    "nom": "chef",
+    "hp": 150,
+    "tier": 2,
+    "image": "monster-pics/Chef_Transparent.webp",
+    "description": "Une grosse grenouille moustachue qui erre jusqu’à vous repérer, sourit, puis bondit sur vous en faisant tournoyer ses couteaux. S’il rate son saut, il s’étale au sol et reste vulnérable : c’est le moment de fuir ou de frapper."
+  },
+  {
+    "nom": "gambit",
+    "hp": 150,
+    "tier": 2,
+    "image": "monster-pics/Gambit_monster.webp",
+    "description": "Un monstre-roulette qui vous attrape et fait tourner sa roue : selon la case, vous gagnez des PV, un soin complet ou de l’argent, mais vous pouvez aussi perdre 50 PV ou tomber à 1 PV. L’étourdir pendant qu’il tient un joueur blesse ce dernier."
+  },
+  {
+    "nom": "headgrab",
+    "hp": 150,
+    "tier": 2,
+    "image": "monster-pics/Headgrab_monster.webp",
+    "description": "Un combattant au corps à corps qui griffe et lance des coups de pied plongeants. En coopération, il peut ramasser la tête d’un joueur mort et se l’attacher : il attaque alors plus vite et le joueur éliminé voit à travers ses yeux."
+  },
+  {
+    "nom": "heart hugger",
+    "hp": 300,
+    "tier": 2,
+    "image": "monster-pics/Heart_Hugger_monster.webp",
+    "description": "Une créature au cœur flottant qui, en vous repérant, crache un nuage de gaz qui vous attire vers elle avant de vous gifler cinq fois de suite, soit environ 150 dégâts au total. Un coéquipier peut vous tirer en arrière pour briser le combo."
+  },
+  {
+    "nom": "hidden",
+    "hp": 100,
+    "tier": 2,
+    "image": "monster-pics/Hidden_Transparent.webp",
+    "description": "Un fantôme presque invisible qu’on repère surtout au bruit : respiration lourde, pas humides, parfois empreintes et buée. Il n’inflige aucun dégât mais emporte un joueur et le dépose ailleurs, parfois au camion, parfois au milieu d’un nid de monstres."
+  },
+  {
+    "nom": "mentalist",
+    "hp": 150,
+    "tier": 2,
+    "image": "monster-pics/Mentalist_Transparent.webp",
+    "description": "Une entité qui se téléporte et déclenche un champ d’antigravité : tout ce qui vous entoure est soulevé une dizaine de secondes, puis écrasé au sol. Se cacher sous un meuble peut être fatal, alors qu’être soulevé haut limite les dégâts de chute."
+  },
+  {
+    "nom": "oogly",
+    "hp": 200,
+    "tier": 2,
+    "image": "monster-pics/Oogly_monster.webp",
+    "description": "Un monstre volant qui patrouille en projetant un cercle de détection vert sous lui. Si vous y restez trop longtemps, il plonge sur vous, vous attrape et vous jette, ce qui inflige des dégâts qui s’accumulent vite, surtout près d’un vide."
+  },
+  {
+    "nom": "rugrat",
+    "hp": 150,
+    "tier": 2,
+    "image": "monster-pics/Rugrat_Transparent.webp",
+    "description": "Un petit voleur qui ramasse des objets de valeur ou du matériel et les lance sur vous dès qu’il vous voit, blessant le joueur et abîmant l’objet. Les mains vides, il se contente de fuir."
+  },
+  {
+    "nom": "upscream",
+    "hp": 50,
+    "tier": 2,
+    "image": "monster-pics/Upscream_Transparent.webp",
+    "description": "Un humanoïde difforme qui court au sol, sur les murs et au plafond, souvent en petit groupe. Quand il vous repère, il vous attrape, hurle, vous blesse et vous projette en arrière, étourdi ; à plusieurs, ils peuvent vous enchaîner jusqu’à la mort."
+  },
+  {
+    "nom": "cleanup crew",
+    "hp": 350,
+    "tier": 3,
+    "image": "monster-pics/Cleanup_Crew_monster.webp",
+    "description": "Une masse couverte de têtes qui lui donnent une vision à 360°. Elle lance des têtes explosives qui rebondissent vers vous et laissent de la radiation, et en lâche une dernière en mourant : mieux vaut attraper la tête et la renvoyer de côté."
+  },
+  {
+    "nom": "clown",
+    "hp": 250,
+    "tier": 3,
+    "image": "monster-pics/Clown_beamer.webp",
+    "description": "Une bête titubante au visage de clown étiré, que l’on entend venir à ses pas lourds. En vous voyant, elle rit puis balaye la zone d’un laser dévastateur qui détruit portes, meubles et butin ; sans laser, elle vous envoie valser d’un coup de pied."
+  },
+  {
+    "nom": "headman",
+    "hp": 250,
+    "tier": 3,
+    "image": "monster-pics/Headman_Transparent.webp",
+    "description": "Une énorme tête flottante à la vue faible, qui réagit instantanément à la lumière d’une lampe torche : elle siffle, fonce, puis mord pour de lourds dégâts avec un fort recul. Après chaque morsure, elle met du temps à se remettre."
+  },
+  {
+    "nom": "huntsman",
+    "hp": 250,
+    "tier": 3,
+    "image": "monster-pics/Huntsman_Transparent.webp",
+    "description": "Un chasseur aveugle armé d’un fusil à pompe, à l’ouïe redoutable : il tire sur le moindre bruit (voix, pas, objet ramassé, autres monstres). Il ne poursuit pas ses cibles mais touche presque à coup sûr ; on peut le leurrer en lançant un objet."
+  },
+  {
+    "nom": "loom",
+    "hp": 500,
+    "tier": 3,
+    "image": "monster-pics/Loom_monster.webp",
+    "description": "Une silhouette d’ombre qui sait toujours où vous êtes, partout sur la carte : des mains sombres apparaissent sur votre écran quand elle vous a ciblé. Son claquement de mains inflige jusqu’à 100 dégâts ; elle renonce après plusieurs attaques ratées, donc il faut bouger sans cesse."
+  },
+  {
+    "nom": "reaper",
+    "hp": 250,
+    "tier": 3,
+    "image": "monster-pics/Reaper_Transparent.webp",
+    "description": "Un épouvantail rembourré de paille, lent et à la vue faible : s’accroupir et tourner un coin suffit souvent à le semer. S’il vous repère, il charge en agitant des lames qui font lâcher vos objets et peuvent vider vos PV en quelques secondes."
+  },
+  {
+    "nom": "robe",
+    "hp": 250,
+    "tier": 3,
+    "image": "monster-pics/Robe_Transparent.webp",
+    "description": "Un traqueur rapide qui suit les joueurs lentement et en silence, souvent sans qu’ils s’en aperçoivent. Dès qu’on le regarde dans les yeux, il se lance dans une poursuite à pleine vitesse, fouille sous les tables et dans les placards, et ses coups ont un recul violent."
+  },
+  {
+    "nom": "trudge",
+    "hp": 500,
+    "tier": 3,
+    "image": "monster-pics/Trudge_Transparent.webp",
+    "description": "Un colosse très lent qui traîne une énorme masse dont le grincement s’entend à travers les murs. Quand il vous repère, il vous attire avec une onde de choc puis vous écrase d’un coup de masse quasi mortel. Mieux vaut se cacher à distance et le laisser passer."
+  },
+  {
+    "nom": "pony",
+    "hp": 400,
+    "tier": 3,
+    "image": "monster-pics/Pony_Temp_Image.webp",
+    "description": "Un cheval au regard exorbité et à la longue langue pendante, ajouté par la mise à jour Sunstone. Ce monstre de niveau 3 traverse les pièces à toute vitesse et attrape les joueurs avec sa langue ; ses autres comportements sont encore peu documentés."
+  }
+]
