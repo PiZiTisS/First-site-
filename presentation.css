@@ -62,6 +62,7 @@ body{
     text-decoration: none;
     color: white;
     font-size: 30px;
+    min-width: 200px;
     background-color: rgb(249, 109, 0);
     width: 30%;
     display: flex;
@@ -97,6 +98,7 @@ body{
     border-radius: 20px;
     border: 2px solid rgb(249, 109, 0);
     width: 22%;
+    min-width: 200px;
     font-size: 20px;
     padding: 35px;
     text-align: center;
@@ -174,14 +176,14 @@ form{
     padding-top: 200px;
      font-size: 18px;
     }
-     
+
 }
 
 #searchbar{
     border-radius: 20px;
     border: 2px solid rgb(249, 109, 0);
     width: 30%;
-    min-width: 50px;
+    min-width: 150px;
     height: 30px;
 }
 

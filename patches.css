@@ -73,6 +73,7 @@ body{
   font-size: 30px;
   background-color: rgb(249, 109, 0);
   width: 30%;
+  min-width: 200px;
   display: flex;
   justify-content: space-around;
   border-radius: 20px;
